@@ -74,26 +74,31 @@
 | **裸绿冲**     | Raw Drive Rush                 | Drive Rush from neutral (Parry > Forward Dash).                                                           |
 | **绿冲取消**   | Drive Rush Cancel (DRC)        | Canceling a normal into Drive Rush.                                                                       |
 | **斗气反攻**   | Drive Reversal                 | Forward+HP+HK while blocking.                                                                             |
+| **投技循环**   | Throw Loop                     | A situation where a throw leads to another guaranteed throw attempt.                                      |
+| **空跳**       | Empty Jump                     | Jumping without performing an attack.                                                                     |
+| **小跳**       | Short Hop                      | A low altitude jump (often character specific).                                                           |
+| **大跳**       | Super Jump / High Jump         | A higher than normal jump (often input as down-up).                                                       |
 
 ## Mai Shiranui Terminology (不知火舞术语)
 
-| Chinese               | English                     | Input                | Notes                                                                                                                   |
-| :-------------------- | :-------------------------- | :------------------- | :---------------------------------------------------------------------------------------------------------------------- |
-| **轻拳**              | Light Punch                 | LP                   |                                                                                                                         |
-| **中拳**              | Medium Punch                | MP                   |                                                                                                                         |
-| **重拳**              | Heavy Punch                 | HP                   |                                                                                                                         |
-| **轻脚**              | Light Kick                  | LK                   |                                                                                                                         |
-| **中脚**              | Medium Kick                 | MK                   |                                                                                                                         |
-| **重脚**              | Heavy Kick                  | HK                   |                                                                                                                         |
-| **花蝶扇**            | Kachousen                   | 236P                 | Projectile (Fan).                                                                                                       |
-| **乱花蝶扇**          | Midare Kachousen            | 236[236]P / 236PP~6P | Usually refers to the OD follow-up or specific variation. Note: "Midare Kachousen" listed in frame data for 236[PP]~6P. |
-| **龙炎舞**            | Ryuuenbu                    | 214P                 | "Flame Dance". The PDF calls it "24P".                                                                                  |
-| **必杀忍蜂**          | Hissatsu Shinobi Bachi      | 236K                 | "Deadly Ninja Bees".                                                                                                    |
-| **飞鼯之舞**          | Musasabi no Mai             | j.214P               | "Flying Squirrel Dance" (Divekick).                                                                                     |
-| **超必杀忍蜂**        | Chou Hissatsu Shinobi Bachi | 236236P / SA1        | Super Art 1.                                                                                                            |
-| **阳炎之舞**          | Kagerou no Mai              | 236236K / SA2        | Super Art 2 (Flame Pillar).                                                                                             |
-| **不知火流·红莲之舞** | Shiranui Ryu: Guren no Mai  | 214214P / SA3 / CA   | Super Art 3 / Critical Art.                                                                                             |
-| **火BUFF**            | Flame Stocks                | SA1 Install          | Resource gained after SA1.                                                                                              |
-| **中拳（前）**        | Senkotsu Uchi               | 6MP                  | Overhead command normal.                                                                                                |
-| **重脚（后）**        | Hoshi Kujaku                | 4HK                  | "Star Peacock" (Handstand kick/Anti-air).                                                                               |
-| **Target Combo**      | Hien Ren Kyaku              | 5LK~LK~LK            | Target Combo sequence.                                                                                                  |
+| Chinese                   | English                        | Input                | Notes                                                                                                                   |
+| :------------------------ | :----------------------------- | :------------------- | :---------------------------------------------------------------------------------------------------------------------- |
+| **轻拳**                  | Light Punch                    | LP                   |                                                                                                                         |
+| **中拳**                  | Medium Punch                   | MP                   |                                                                                                                         |
+| **重拳**                  | Heavy Punch                    | HP                   |                                                                                                                         |
+| **轻脚**                  | Light Kick                     | LK                   |                                                                                                                         |
+| **中脚**                  | Medium Kick                    | MK                   |                                                                                                                         |
+| **重脚**                  | Heavy Kick                     | HK                   |                                                                                                                         |
+| **花蝶扇**                | Kachousen                      | 236P                 | Projectile (Fan).                                                                                                       |
+| **乱花蝶扇**              | Midare Kachousen               | 236[236]P / 236PP~6P | Usually refers to the OD follow-up or specific variation. Note: "Midare Kachousen" listed in frame data for 236[PP]~6P. |
+| **龙炎舞**                | Ryuuenbu                       | 214P                 | "Flame Dance". The PDF calls it "24P".                                                                                  |
+| **必杀忍蜂**              | Hissatsu Shinobi Bachi         | 236K                 | "Deadly Ninja Bees".                                                                                                    |
+| **飞翔龙炎阵**            | Hishou Ryuuenjin               | 623K                 | Rising dragon kick (DP).                                                                                                |
+| **飞鼯之舞**              | Musasabi no Mai                | j.214P               | "Flying Squirrel Dance" (Divekick).                                                                                     |
+| **阳炎之舞**              | Kagerou no Mai                 | 236236P / SA1        | Super Art 1 (Flame Pillar).                                                                                             |
+| **超必杀忍蜂**            | Chou Hissatsu Shinobi Bachi    | 236236K / SA2        | Super Art 2 (Cartwheel).                                                                                                |
+| **不知火流・燕舞•阋杀樱** | Shiranui Ryuu: Enbu Ada Zakura | 214214P / SA3 / CA   | Super Art 3 / Critical Art.                                                                                             |
+| **火BUFF**                | Flame Stocks                   | SA1 Install          | Resource gained after SA1.                                                                                              |
+| **中拳（前）**            | Senkotsu Uchi                  | 6MP                  | Overhead command normal.                                                                                                |
+| **重脚（后）**            | Hoshi Kujaku                   | 4HK                  | "Star Peacock" (Handstand kick/Anti-air).                                                                               |
+| **飞燕连脚**              | Hien Ren Kyaku                 | 5LK~LK~LK            | Target Combo sequence.                                                                                                  |
